@@ -306,3 +306,6 @@ Table of Contents
 
 ## SQL youtube
 - [https://www.youtube.com/watch?v=LHgUes2genI](https://www.youtube.com/watch?v=LHgUes2genI)<br>
+
+## SQL Github
+- [https://github.com/dhamaniasad/awesome-postgres?via=dailydev](https://github.com/dhamaniasad/awesome-postgres?via=dailydev)<br>
